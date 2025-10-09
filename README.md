@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 #  Welcome to the Repository **UI_Flutter**   
@@ -70,3 +71,6 @@ Think of this as your **handy cookbook of Flutter widgets** 👩‍💻👨‍�
 
 ---
 
+=======
+# ui_flutter
+>>>>>>> 8d213abe8dc5aba6a558df72d6f6bafde02bfcb5
